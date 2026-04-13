@@ -12,7 +12,7 @@ import './index.css';
 
 const App: React.FC = () => {
   return (
-    <Router>
+    <Router basename="/worksshoes">
       <Routes>
         <Route element={<AppFrame />}>
           <Route path="/" element={<Welcome />} />
